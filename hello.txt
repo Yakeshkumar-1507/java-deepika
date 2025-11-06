@@ -1,3 +1,4 @@
-Hello world
+Hi everyone
+
 Welcome to scale soft solutions
 Automation testing to reduce human effect
